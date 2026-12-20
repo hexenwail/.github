@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://hexenwail.github.io/"><strong>Community site</strong></a> ·
   <a href="https://github.com/hexenwail/hexenwail/releases/latest"><strong>Download</strong></a> ·
   <a href="https://hexenwail.github.io/hexenwail/"><strong>Play the demo in your browser</strong></a> ·
   <a href="https://github.com/hexenwail/hexenwail"><strong>Source code</strong></a> ·
@@ -23,8 +24,9 @@ The browser launcher offers Raven’s free three-level demo. For the full game, 
 
 ### Help shape the next release
 
+- [Ask a question or share a map, screenshot or mod](https://github.com/hexenwail/hexenwail/discussions/1350).
 - [Vote for features](https://github.com/orgs/hexenwail/projects/1/views/10) by adding a thumbs-up to the original issue, or [suggest a new one](https://github.com/hexenwail/hexenwail/issues/new?template=05_feature_request.yml).
 - [See what’s next](https://github.com/hexenwail/hexenwail/milestones) and [follow development](https://github.com/orgs/hexenwail/projects/1/views/5).
-- [Report a bug](https://github.com/hexenwail/hexenwail/issues/new/choose) or [contribute code](https://github.com/hexenwail/hexenwail/blob/master/CONTRIBUTING.md).
+- [Test a good first issue](https://github.com/hexenwail/hexenwail/issues?q=is%3Aopen+label%3A%22good+first+issue%22), [report a bug](https://github.com/hexenwail/hexenwail/issues/new/choose) or [contribute code](https://github.com/hexenwail/hexenwail/blob/master/CONTRIBUTING.md).
 
 Hexenwail is an independent fan project, not affiliated with Raven Software or id Software.
