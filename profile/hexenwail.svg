@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="208" viewBox="0 0 1080 208" role="img" aria-label="Hexenwail — Hexen II on modern systems">
+  <defs>
+    <radialGradient id="sky" r="76%"><stop stop-color="#51233b"/><stop offset="1" stop-color="#100f18"/></radialGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff3ce"/><stop offset="1" stop-color="#c88a48"/></linearGradient>
+    <g id="seal" fill="none" stroke="#c18a58" stroke-width="2">
+      <path d="M0 -63 45 0 0 63 -45 0Z M0 -45 32 0 0 45 -32 0Z"/>
+      <path d="M-12 -18V18M12 -18V18M-18 0H18" stroke-width="5"/>
+      <path d="M0 -76V-36M0 36V76M-65 0H-24M24 0H65"/>
+    </g>
+  </defs>
+  <rect width="1080" height="208" rx="10" fill="url(#sky)"/>
+  <path d="M25 16H1055M25 192H1055M12 104H70M145 104H211M869 104H935M1010 104H1068" stroke="#956642"/>
+  <use xlink:href="#seal" x="105" y="104"/><use xlink:href="#seal" x="975" y="104"/>
+  <g text-anchor="middle">
+    <text x="540" y="116" font-family="Georgia,serif" font-weight="bold" font-size="78" letter-spacing="6" fill="url(#metal)">HEXENWAIL</text>
+    <text x="540" y="156" font-family="sans-serif" font-size="17" letter-spacing="6" fill="#efd5b1">HEXEN II ON MODERN SYSTEMS</text>
+  </g>
+</svg>
